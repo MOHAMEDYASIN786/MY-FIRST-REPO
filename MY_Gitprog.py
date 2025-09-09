@@ -1,0 +1,5 @@
+print("Addition:",5+3)
+print("Subtraction:",10-2)
+print("Multiplication:",4*2)
+print("Division:",16/2)
+print("Floor Division:",17//3)
